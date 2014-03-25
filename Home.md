@@ -1,1 +1,1 @@
-Welcome to the bics wiki!
+[Plugins](plugins)
