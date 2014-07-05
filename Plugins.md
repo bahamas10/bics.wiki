@@ -9,3 +9,4 @@ dvorak | https://github.com/bahamas10/bash-dvorak | Provide simple functions for
 analysis | https://github.com/bahamas10/bash-analysis | Various tools for text extraction, representation, and analysis | bahamas10 | MIT
 interactivity | https://github.com/bahamas10/bash-interactivity | Utilities to work with bash while interactive | bahamas10 | MIT
 newline | https://github.com/bahamas10/bash-newline | ZSH styled % newline for bash | bahamas10 | MIT
+trash | https://github.com/bahamas10/bash-trash | Move files to your operating system trash instead of rm'ing them | bahamas10 | MIT
