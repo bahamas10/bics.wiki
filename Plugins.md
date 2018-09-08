@@ -10,3 +10,4 @@ analysis | https://github.com/bahamas10/bash-analysis | Various tools for text e
 interactivity | https://github.com/bahamas10/bash-interactivity | Utilities to work with bash while interactive | bahamas10 | MIT
 newline | https://github.com/bahamas10/bash-newline | ZSH styled % newline for bash | bahamas10 | MIT
 trash | https://github.com/bahamas10/bash-trash | Move files to your operating system trash instead of rm'ing them | bahamas10 | MIT
+path | https://github.com/bahamas10/bash-path | Functions to modify comma separated variables like `$PATH` or `$MANPATH` | bahamas10 | MIT
